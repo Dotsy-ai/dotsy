@@ -1,15 +1,21 @@
 {
   "name": "dotsy",
-  "displayName": "Dotsy",
+  "displayName": "dotsy",
   "version": "1.0.0",
   "description": "AI-first website builder over MCP. Build, edit, import, and publish sites from Cursor with your own AI.",
   "author": {
-    "name": "Dotsy",
-    "email": "zzare.manojlovic@gmail.com"
+    "name": "dotsy",
+    "email": "hello@dotsy.ai"
   },
   "homepage": "https://dotsy.ai",
-  "repository": "https://github.com/Dotsy-ai/cursor-plugin",
+  "repository": "https://github.com/dotsy-ai/dotsy",
   "license": "MIT",
-  "keywords": ["mcp", "website", "hosting", "cms", "sites"],
+  "keywords": [
+    "mcp",
+    "website",
+    "hosting",
+    "cms",
+    "sites"
+  ],
   "logo": "assets/logo.svg"
 }

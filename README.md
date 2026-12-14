@@ -1,6 +1,6 @@
-# Dotsy for Cursor and Grok Build
+# dotsy for Cursor and Grok Build
 
-One-click [Dotsy](https://dotsy.ai) MCP for Cursor and [Grok Build](https://x.ai/grok). Your AI builds, edits, and publishes sites; Dotsy hosts them.
+One-click [dotsy](https://dotsy.ai) MCP for Cursor and [Grok Build](https://x.ai/grok). Your AI builds, edits, and publishes sites; dotsy hosts them.
 
 MCP endpoint: `https://mcp.dotsy.ai/mcp`
 
@@ -10,12 +10,12 @@ MCP endpoint: `https://mcp.dotsy.ai/mcp`
 
 1. Install this plugin from the Cursor Marketplace (or clone locally for testing).
 2. Open **Cursor Settings → Tools & MCP**.
-3. Click **Connect** next to `dotsy` and sign in to Dotsy in the browser.
+3. Click **Connect** next to `dotsy` and sign in to dotsy in the browser.
 
 ### Grok Build
 
 1. Install this plugin from the [xAI Plugin Marketplace](https://github.com/xai-org/plugin-marketplace).
-2. Click **Connect** next to `dotsy` and sign in to Dotsy in the browser via OAuth.
+2. Click **Connect** next to `dotsy` and sign in to dotsy in the browser via OAuth.
 
 ## Local test
 
@@ -23,7 +23,7 @@ MCP endpoint: `https://mcp.dotsy.ai/mcp`
 cp -R . ~/.cursor/plugins/local/dotsy
 ```
 
-Reload Cursor, then connect Dotsy under Tools & MCP.
+Reload Cursor, then connect dotsy under Tools & MCP.
 
 ## Docs
 
